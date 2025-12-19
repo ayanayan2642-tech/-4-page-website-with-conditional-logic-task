@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Grade Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Number</a>
+        <a href="age.html">Age</a>
+        <a href="marks.html">Marks</a>
+        <a href="calculator.html">Calculator</a>
+    </nav>
+
+    <div class="container">
+        <h1>Marks & Grade Checker</h1>
+
+        <label for="marks">Enter Marks (0 - 100)</label>
+        <input type="number" id="marks" placeholder="Enter marks">
+
+        <button onclick="checkMarks()">Check Grade</button>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
