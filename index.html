@@ -1,29 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Number Analyzer</title>
+    <meta charset="UTF-8">
+    <title>Conditional Logic Assignment</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <nav>
-        <a href="index.html">Number</a>
+        <a href="index.html">Home</a>
+        <a href="number.html">Number</a>
         <a href="age.html">Age</a>
         <a href="marks.html">Marks</a>
         <a href="calculator.html">Calculator</a>
     </nav>
 
     <div class="container">
-        <h1>Number Analyzer</h1>
-        <label>Enter Number</label>
-        <input type="number" id="num">
-        <button onclick="analyzeNumber()">Check</button>
-        <div id="result" class="result"></div>
+        <h1>JavaScript Conditional Logic</h1>
+
+        <p style="text-align:center; color:#555; font-size:16px; margin-bottom:25px;">
+            This project demonstrates JavaScript conditional statements using
+            real-world examples.
+        </p>
+
+        <button onclick="location.href='number.html'">Number Analyzer</button>
+        <button onclick="location.href='age.html'">Age Eligibility</button>
+        <button onclick="location.href='marks.html'">Marks & Grade Checker</button>
+        <button onclick="location.href='calculator.html'">Mini Calculator</button>
     </div>
 
-    <script src="script.js"></script>
 </body>
 
 </html>
